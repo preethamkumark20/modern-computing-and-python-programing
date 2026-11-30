@@ -8,8 +8,8 @@ def addition_of_two_numbers(a,b):
     print(f"the product of (x)and(y)is{prod}")
     print(f"the division of(x)and(y)is{div}")
     
-    x=int(input("enter a first number:"))
-    y=int(input("entera second number"))
+x=int(input("enter a first number:"))
+y=int(input("enter a second number:"))
     
-    addition_of_two_numbers(x,y)
+addition_of_two_numbers(x,y)
     
