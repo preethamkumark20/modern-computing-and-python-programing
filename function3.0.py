@@ -9,4 +9,4 @@ number = int(input("Enter a positive integer: "))
 while number <= 0:
     number = int(input("Please enter a positive integer: "))
 
-print(f"The factorial of {number} is {factorial(number)}") 
+print(f"The factorial of {number} is {factorial(number)}")
